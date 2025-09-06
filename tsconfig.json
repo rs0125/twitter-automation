@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", // Use a modern ECMAScript version
+    "module": "NodeNext", // Use the modern Node.js module system
+    "moduleResolution": "NodeNext",
+    "outDir": "./dist", // Where to output the compiled JavaScript
+    "rootDir": "./src", // Where your source TypeScript code lives
+    "strict": true, // Enforce strict type-checking
+    "esModuleInterop": true // Allows for better compatibility between module types
+  }
+}
